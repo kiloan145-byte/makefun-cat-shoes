@@ -8,8 +8,9 @@ to /output/entry.txt. Standard library only.
 import os
 
 LINE = (
-    "Sorry I'm late — my cat claimed my warm shoes, gave me the "
-    "unblinking landlord stare, and this meeting starts when she blinks."
+    "Sorry I'm 14 minutes late, Mr. Carter—Miso sat on both warm shoes, "
+    "bit my ankle twice for reaching, rejected 3 treats, then purred: "
+    "'He works for me now.'"
 )
 
 

@@ -6,7 +6,8 @@
 
 Entry for make.fun's "The Funniest One-Line Excuse for Being Late Because Your
 Cat Sat on Your Shoes" bounty: a small Python program that writes one funny
-line (under 160 characters) explaining the lateness.
+line (under 160 characters) explaining the lateness. Rebuild: a named boss,
+a named cat, counted bites and rejected treats, and a final claim of ownership.
 
 ## Run
 
